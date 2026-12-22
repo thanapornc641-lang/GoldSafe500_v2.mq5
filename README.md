@@ -1,0 +1,1 @@
+# GoldSafe500_v2.mq5
